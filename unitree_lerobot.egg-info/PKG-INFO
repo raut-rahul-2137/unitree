@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: unitree_lerobot
+Version: 0.3.0
+Summary: unitree data conversion and real machine inference verification
+Author: unitree
+License: Apache-2.0
+Keywords: unitree,robotics,lerobot
+Requires-Python: <3.11,>=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: transformers>=4.45.2
+Requires-Dist: tyro>=0.9.10
+Requires-Dist: matplotlib>=3.9.0
+Requires-Dist: meshcat==0.3.2
+Requires-Dist: logging_mp
